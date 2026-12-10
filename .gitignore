@@ -223,3 +223,7 @@ __marimo__/
 odoo.conf
 .idea/*
 !.idea/runConfigurations/
+
+# Odoo 본체(별도 clone)는 저장소에 포함하지 않음
+odoo/
+.DS_Store

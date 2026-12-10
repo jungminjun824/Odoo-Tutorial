@@ -1,5 +1,5 @@
 [options]
-addons_path = ../odoo/addons,./addons
+addons_path = odoo/addons,local-addons
 db_name = odoo-test
 dbfilter = ^odoo-test$
 http_port = 8059
